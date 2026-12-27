@@ -1,0 +1,20 @@
+{
+  "name": "triage_privacy_dsar_sets_24h_sla",
+  "kind": "triage",
+  "text": "Customer submitted a DSAR asking for erasure of their personal data.",
+  "received_at": "2026-01-05T10:00:00Z",
+  "matter_ref": "M-100",
+  "expect": {
+    "ok": true,
+    "matter_ref": "M-100",
+    "category": {
+      "id": "privacy_request",
+      "confidence": "high",
+      "matched_terms": ["dsar", "erasure", "personal data"]
+    },
+    "priority": {"level": "P2", "sla_hours": 24},
+    "owner": {"team": "privacy-team", "queue": "legal-ops/privacy"},
+    "sla": {"hours": 24, "due_at": "2026-01-08T10:00:00+00:00"},
+    "disclaimer": {"$contains": "not legal advice"}
+  }
+}

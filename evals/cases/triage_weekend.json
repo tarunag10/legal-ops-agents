@@ -1,0 +1,11 @@
+{
+  "name": "triage_friday_dsar_rolls_over_weekend",
+  "kind": "triage",
+  "text": "DSAR from a customer",
+  "received_at": "2026-01-09T16:00:00Z",
+  "expect": {
+    "ok": true,
+    "priority": {"level": "P2"},
+    "sla": {"due_at": "2026-01-14T16:00:00+00:00"}
+  }
+}

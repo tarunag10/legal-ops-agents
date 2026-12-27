@@ -1,0 +1,7 @@
+{
+  "name": "triage_invalid_received_at_error",
+  "kind": "triage",
+  "text": "Review the NDA",
+  "received_at": "yesterday",
+  "expect": {"ok": false, "error": {"code": "invalid_datetime"}}
+}

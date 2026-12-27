@@ -1,0 +1,13 @@
+{
+  "name": "triage_urgent_contract_is_p1_same_day",
+  "kind": "triage",
+  "text": "Urgent: please redline the NDA and review the clause in the agreement today.",
+  "received_at": "2026-01-05T10:00:00Z",
+  "expect": {
+    "ok": true,
+    "category": {"id": "contract_review", "confidence": "high"},
+    "priority": {"level": "P1", "sla_hours": 4},
+    "owner": {"team": "contracts-team"},
+    "sla": {"due_at": "2026-01-05T14:00:00+00:00"}
+  }
+}

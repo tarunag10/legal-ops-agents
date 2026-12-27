@@ -1,0 +1,7 @@
+{
+  "name": "sla_hours_zero_is_invalid",
+  "kind": "sla",
+  "received_at": "2026-01-05T10:00:00Z",
+  "hours": 0,
+  "expect": {"ok": false, "error": {"code": "invalid_hours"}}
+}
