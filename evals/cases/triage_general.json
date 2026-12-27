@@ -1,0 +1,12 @@
+{
+  "name": "triage_general_question_is_p4",
+  "kind": "triage",
+  "text": "Can you help with something?",
+  "received_at": "2026-01-05T10:00:00Z",
+  "expect": {
+    "ok": true,
+    "category": {"id": "general", "score": 0},
+    "priority": {"level": "P4", "sla_hours": 120},
+    "owner": {"team": "legal-ops", "queue": "legal-ops/general"}
+  }
+}

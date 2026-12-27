@@ -1,0 +1,7 @@
+{
+  "name": "triage_empty_request_error",
+  "kind": "triage",
+  "text": "   ",
+  "received_at": "2026-01-05T10:00:00Z",
+  "expect": {"ok": false, "error": {"code": "empty_request"}}
+}

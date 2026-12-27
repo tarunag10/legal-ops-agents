@@ -1,0 +1,7 @@
+{
+  "name": "cli_prompts_lists_reference_templates",
+  "kind": "cli",
+  "args": ["prompts", "list"],
+  "expect_exit": 0,
+  "expect_json": {"ok": true, "prompts": ["escalation", "report", "triage"]}
+}
